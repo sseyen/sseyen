@@ -12,7 +12,7 @@ Backend developer specializing in Python-based automation and data systems. I al
 
 ### 🛠️ Technical Stack
 
-* **Languages:** `Python`, `C/C++`, `SQL`
+* **Languages:** `Python`, `Go`, `C/C++`, `SQL`
 * **Backend:** `FastAPI`, `Pydantic`
 * **Data & Scraping:** `Parsel`, `MongoDB`, `Postgres`
 * **System & Infra:** `Docker`, `Git`, `Linux`, `Memory Management`
