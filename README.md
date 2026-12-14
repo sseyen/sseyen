@@ -20,5 +20,3 @@ Full-stack developer based in Prague. I build web apps end to end: backend, fron
 
 🎓 Czech Technical University in Prague · Bachelor's, Applied Informatics · 2027\
 💻 42 Prague · Software engineering in C/C++, Unix and networking · 2027
-
-[LinkedIn](https://linkedin.com/in/sseyen)
