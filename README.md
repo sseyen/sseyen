@@ -1,40 +1,24 @@
-# 🚀 Alexandr Lisseyenko
-**Software Engineer | Python | FastAPI**
+# Alexandr Lisseyenko
 
-**Applied Informatics *@CTU* | Core Curriculum *@42Prague***
+Full-stack developer based in Prague. I build web apps end to end: backend, frontend, infrastructure and AI.
 
----
+### Now
 
-### 📖 Overview
-Backend developer specializing in Python-based automation and data systems. I also focus on low-level system programming and algorithmic challenges in C/C++, primarily through projects at *@42Prague*.
+- 🛠 Building a B2B data platform as a full-stack developer
+- 🔬 Writing my bachelor's thesis: neural networks that track light inside a scintillator, with the Czech Academy of Sciences
+- 🐚 Writing C and C++ at 42 Prague: shells, IRC servers, multithreading, raycasting
 
----
+### Skills
 
-### 🛠️ Technical Stack
+**Backend** · Python, FastAPI, Django, Go, gRPC, PostgreSQL, MongoDB\
+**Frontend** · React, TypeScript, HTML/CSS\
+**DevOps** · Docker, GitLab CI/CD, Nginx, Linux, monitoring\
+**Systems** · C, C++, Unix, multithreading, sockets\
+**AI / ML** · computer vision model training, AI-powered automation
 
-* **Languages:** `Python`, `Go`, `C/C++`, `SQL`
-* **Backend:** `FastAPI`, `Pydantic`
-* **Data & Scraping:** `Parsel`, `MongoDB`, `Postgres`
-* **System & Infra:** `Docker`, `Git`, `Linux`, `Memory Management`
+### Education
 
----
+🎓 Czech Technical University in Prague · Bachelor's, Applied Informatics · 2027\
+💻 42 Prague · Software engineering in C/C++, Unix and networking · 2027
 
-### 🏗️ Core Experience
-
-* **Backend Development:** Building APIs and services using FastAPI and Pydantic.
-* **Data Engineering:** Developing scrapers for SERP data and automated JSON extraction.
-* **System Programming (C/C++):** Experience with Unix shells, multithreading, and memory management.
-* **Network Tools:** Creating internal utilities for proxy health monitoring.
-
----
-
-### 🎓 Education
-
-* **Czech Technical University (CTU)** – *Applied Informatics*.
-* **42Prague** – *Software Engineering (Core Curriculum)*.
-
----
-
-### 📫 Contact
-* **Location:** Prague, CZ 🇨🇿
-* **Email:** alexandr.lisseyenko@gmail.com
+[LinkedIn](https://linkedin.com/in/sseyen)
