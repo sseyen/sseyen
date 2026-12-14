@@ -4,13 +4,13 @@ Full-stack developer based in Prague. I build web apps end to end: backend, fron
 
 ### Now
 
-- 🛠 Building a B2B data platform as a full-stack developer
+- 🛠 Working as a full-stack developer: web apps, APIs, CI/CD pipelines, web data extraction and computer vision models
 - 🔬 Writing my bachelor's thesis: neural networks that track light inside a scintillator, with the Czech Academy of Sciences
 - 🐚 Writing C and C++ at 42 Prague: shells, IRC servers, multithreading, raycasting
 
 ### Skills
 
-**Backend** · Python, FastAPI, Django, Go, gRPC, PostgreSQL, MongoDB\
+**Backend** · Python, FastAPI, Django, Go, gRPC, PostgreSQL, MongoDB, web scraping\
 **Frontend** · React, TypeScript, HTML/CSS\
 **DevOps** · Docker, GitLab CI/CD, Nginx, Linux, monitoring\
 **Systems** · C, C++, Unix, multithreading, sockets\
